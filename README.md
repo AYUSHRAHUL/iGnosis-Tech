@@ -153,12 +153,20 @@ To run all the test cases, click on the "Run" button.
 
 If all of your testcase passes (against your sever!), you can proceed to deploy your application
 
-## 3. Deploy it
+## 3. Create script to help us test
+
+Create a script called `test.sh` (Linux/Mac/WSL), `test.bat` (Windows) or `test.ps1` (Windows). Bonus point for `sh` script. Anyway, the script should:
+1. Start your server
+2. Run newman tests against your server and print the output from newman on console
+
+Before running `test.sh`, we wil ensure that we have requirement.txt and newman installed -- so no need to test for those.
+
+## 4. Deploy it
 If all of the test case pass, you have to deploy your server on any provider of your choice Railway, Vercel, Leapcell, Render. 
 
 ----------
 
 
-## 4. Submit your task
+## 5. Submit your task
 
 Please submit it on the link you've received over email -- Your url will be manually reviewed and someone from our team will get back.
